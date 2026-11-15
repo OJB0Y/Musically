@@ -5118,8 +5118,8 @@ if (song.video && !IS_DESKTOP) {
   // hide video
   bgVideo.classList.remove('show');
   setTimeout(() => bgVideo.style.display = 'none', 500);
-  videoOverlay.style.background = 'linear-gradient(to bottom,#6e6e6e4a, #0000007a 80%)';
-  bgOverlay.style.background = 'linear-gradient(to bottom, #0000007a, #121212 32%)';
+  videoOverlay.style.background = 'linear-gradient(to bottom,#0000003a 1%, #0000006a 78%, #000000ba)';
+  bgOverlay.style.background = 'linear-gradient(to bottom, #000000ba, #121212 32%)';
 
   seekBar.style.opacity = 1;
 
