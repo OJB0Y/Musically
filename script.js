@@ -4920,15 +4920,15 @@ function loadSong(index) {
       if(IS_DESKTOP){
         updatePlaylistGradient(colors.dark);
         currentBarColor = colors.light;
-        lyricsSection.style.background = colors.vibrant;
-        lyricsScreen.style.background = colors.vibrant
-        openLyricsBtn.style.color = colors.vibrant;
+        lyricsSection.style.background = colors.dark;
+        lyricsScreen.style.background = colors.dark
+        openLyricsBtn.style.color = colors.dark;
       } else {
         updatePlaylistGradient(colors.dark);
         currentBarColor = colors.light;
-        lyricsSection.style.background = colors.vibrant;
-        lyricsScreen.style.background = colors.vibrant;
-        openLyricsBtn.style.color = colors.vibrant;
+        lyricsSection.style.background = colors.dark;
+        lyricsScreen.style.background = colors.dark;
+        openLyricsBtn.style.color = colors.dark;
       };
     });
   });
@@ -5025,15 +5025,15 @@ if (usingLibraryQueue && currentLibraryQueue.length) {
       if(IS_DESKTOP){
         updatePlaylistGradient(colors.dark);
         currentBarColor = colors.light;
-        lyricsSection.style.background = colors.vibrant;
-        lyricsScreen.style.background = colors.vibrant
-        openLyricsBtn.style.color = colors.vibrant;
+        lyricsSection.style.background = colors.dark;
+        lyricsScreen.style.background = colors.dark
+        openLyricsBtn.style.color = colors.dark;
       } else {
         updatePlaylistGradient(colors.dark);
         currentBarColor = colors.light;
-        lyricsSection.style.background = colors.vibrant;
-        lyricsScreen.style.background = colors.vibrant
-        openLyricsBtn.style.color = colors.vibrant;
+        lyricsSection.style.background = colors.dark;
+        lyricsScreen.style.background = colors.dark;
+        openLyricsBtn.style.color = colors.dark;
       };
     });
   });
