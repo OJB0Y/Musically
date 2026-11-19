@@ -200,37 +200,13 @@ const playlist = [
     video: "videos/AlexZurdo3.mp4",
 },
 {
-    title: "El Culpable ft Dariana",
-    artist: "Alex Zurdo, Funky, Dariana",
-    src: "songs/El Culpable - Alex Zurdo, Funky ft. Dariana (Video Oficial)_320p.mp3",
-    cover: getMp3Art("songs/El Culpable - Alex Zurdo, Funky ft. Dariana (Video Oficial)_320p.mp3"),
-},
-{
-    title: "A Pesar de Mí",//7
+    title: "A Pesar de Mí",//6
     artist: "Alex Zurdo/Funky/Redimi2/Un Corazón/Abby Valdez/Indiomar",
     src: "songs/SpotiDownloader.com - A Pesar de Mí (feat. Un Corazón, Abby Valdez, Indiomar) - Alex Zurdo.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - A Pesar de Mí (feat. Un Corazón, Abby Valdez, Indiomar) - Alex Zurdo.mp3"),
 },
 {
-    title: "Polaris",
-    artist: "Dariana",
-    src: "songs/SpotiDownloader.com - Polaris - Dariana.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Polaris - Dariana.mp3"),
-},
-{
-    title: "Exaltación",
-    artist: "Redimi2/Averly Morillo",
-    src: "songs/SpotiDownloader.com - Exaltación - Redimi2.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Exaltación - Redimi2.mp3"),
-},
-{
-    title: "VUELVO A TI",
-    artist: "Redimi2/Betsy Jo",
-    src: "songs/VUELVO.mp3",
-    cover: getMp3Art("songs/VUELVO.mp3"),
-},
-{
-    title: "BUENA ONDA",//11
+    title: "BUENA ONDA",//7
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - BUENA ONDA - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - BUENA ONDA - Redimi2.mp3"),
@@ -244,7 +220,7 @@ const playlist = [
     video: "videos/Redimi5.mp4",
 },
 {
-    title: "Bacha Drill",//13
+    title: "Bacha Drill",//9
     artist: "Redimi2/Madiel Lara",
     src: "songs/SpotiDownloader.com - Bacha Drill - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Bacha Drill - Redimi2.mp3"),
@@ -257,35 +233,17 @@ const playlist = [
     video: "videos/Redimi7.mp4",
 },
 {
-    title: "A Pesar de Mí - Live",
-    artist: "Redimi2/Funky/Alex Zurdo/Indiomar",
-    src: "songs/SpotiDownloader.com - A Pesar de Mí - Live - Redimi2.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - A Pesar de Mí - Live - Redimi2.mp3"),
-},
-{
-    title: "Esto Suena Bien",
-    artist: "Redimi2/Alex Zurdo/Oveja Cosmica",
-    src: "songs/SpotiDownloader.com - Esto Suena Bien - Redimi2.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Esto Suena Bien - Redimi2.mp3"),
-},
-{
-    title: "Quita y Pon",//17
+    title: "Quita y Pon",//11
     artist: "Alex Zurdo/Funky/Redimi2/Peter Metivier",
     src: "songs/SpotiDownloader.com - Quita y Pon (feat. Peter Metivier) - Alex Zurdo.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Quita y Pon (feat. Peter Metivier) - Alex Zurdo.mp3"),
     video: "videos/AlexZurdo1.mp4",
 },
   {
-    title: "Replay",//18
+    title: "Replay",//12
     artist: "Redimi2, Samantha Kate",
     src: "songs/SpotiDownloader.com - Replay - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Replay - Redimi2.mp3"),
-  },
-  {
-    title: "¿A quién iré?",
-    artist: "Redimi2/Kim Richards/Distrito Royal/Melody Jaine",
-    src: "songs/SpotiDownloader.com - ¿A quién iré_ - Redimi2.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - ¿A quién iré_ - Redimi2.mp3"),
   },
   {
     title: "Por Siempre",
@@ -295,30 +253,11 @@ const playlist = [
     video: "videos/Redimi13.mp4",
   },
   {
-    title: "Jesús viral",
-    artist: "Redimi2/Distrito Royal",
-    src: "songs/SpotiDownloader.com - Jesús viral - Redimi2.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Jesús viral - Redimi2.mp3"),
-  },
-  {
-    title: "Como David", //22
+    title: "Como David", //14
     artist: "Redimi2/Betsy Jo/Melody Jaine",
     src: "songs/SpotiDownloader.com - Como David - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Como David - Redimi2.mp3"),
     video: "videos/Redimi14.mp4",
-  },
-  {
-    title: "Alabaré",
-    artist: "Nacho/Redimi2/Alex Zurdo",
-    src: "songs/SpotiDownloader.com - Alabaré - Nacho.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Alabaré - Nacho.mp3"),
-  },
-  {
-    title: "Lo Que Se Va",
-    artist: "Alex Zurdo/Gabriel EMC",
-    src: "songs/SpotiDownloader.com - Lo Que Se Va - Alex Zurdo.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Lo Que Se Va - Alex Zurdo.mp3"),
-    video: "videos/AlexZurdo2.mp4"
   },
   {
     title: "¿Pa' Qué Preguntan? - Remix",
@@ -333,31 +272,11 @@ const playlist = [
     cover: getMp3Art("songs/SpotiDownloader.com - La niña de los ojos de Dios - Redimi2.mp3"),
   }, 
   {
-    title: "Me Corre",
-    artist: "Redimi2, Pauneto, Vianca \"The Grace\", Borrero",
-    src: "songs/SpotiDownloader.com - Me Corre - Redimi2.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Me Corre - Redimi2.mp3"),
-    video: "videos/Redimi14.mp4",
-  }, 
-  {
-    title: "Frontin",//28
+    title: "Frontin",//17
     artist: "Redimi2, Niko Eme, Temperamento, Wolandia",
     src: "songs/SpotiDownloader.com - Frontin - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Frontin - Redimi2.mp3"),
     video: "videos/Redimi14.mp4",
-  }, 
-  {
-    title: "De Buenas (Remix)",
-    artist: "Josh Gamez, Musiko, Jay Kalyl, Lizzy Parra, Pauneto",
-    src: "songs/SpotiDownloader.com - De Buenas (Remix) - Josh Gamez.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - De Buenas (Remix) - Josh Gamez.mp3"),
-    video: "videos/JoshGamez1.mp4",
-  }, 
-  {
-    title: "Lo Tengo",
-    artist: "MR. Yeison, Lizzy Parra, Oveja Cosmica",
-    src: "songs/SpotiDownloader.com - Lo Tengo - MR. Yeison.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Lo Tengo - MR. Yeison.mp3"),
   }, 
   {
     title: "Kings And Queens",
@@ -365,18 +284,6 @@ const playlist = [
     src: "songs/SpotiDownloader.com - Kings And Queens - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Kings And Queens - Redimi2.mp3"),
     video: "videos/Redimi14.mp4",
-  }, 
-  {
-    title: "Empírico",
-    artist: "Redimi2",
-    src: "songs/SpotiDownloader.com - Empírico - Redimi2.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Empírico - Redimi2.mp3"),
-  }, 
-  {
-    title: "Banco Del Cielo",//33
-    artist: "Ander Bock, MR. Yeison, Odanis BSK",
-    src: "songs/SpotiDownloader.com - Banco Del Cielo - Ander Bock.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Banco Del Cielo - Ander Bock.mp3"),
   }, 
   {
     title: "Por Un Like",
@@ -398,41 +305,16 @@ const playlist = [
     cover: getMp3Art("songs/SpotiDownloader.com - Alegría - Redimi2.mp3"),
   }, 
   {
-    title: "El Sanfuanzon",//37
+    title: "El Sanfuanzon",//22
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - El Sanfuanzon - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - El Sanfuanzon - Redimi2.mp3"),
   }, 
   {
-    title: "Torpe Corazón (ft. Ander Bock)",
-    artist: "Kike Pavón, Ander Bock",
-    src: "songs/SpotiDownloader.com - Torpe Corazón (feat. Ander Bock) - Kike Pavón.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Torpe Corazón (feat. Ander Bock) - Kike Pavón.mp3"),
-  }, 
-  {
-    title: "Ganas De Vivir (Remix)",
-    artist: "Kike Pavón, Alex Zurdo, Manny Montes",
-    src: "songs/SpotiDownloader.com - Ganas De Vivir (Remix) - Kike Pavón.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Ganas De Vivir (Remix) - Kike Pavón.mp3"),
-  }, 
-  {
-    title: "Suficiente (Remix)",
-    artist: "Musiko, Jay Kalyl, Lizzy Parra, Omy Alka",
-    src: "songs/SpotiDownloader.com - Suficiente (Remix) - Musiko.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Suficiente (Remix) - Musiko.mp3"),
-  }, 
-  {
-    title: "Acá Entre Nos",//41
+    title: "Acá Entre Nos",//23
     artist: "Alex Zurdo, Funky, Redimi2",
     src: "songs/SpotiDownloader.com - Acá Entre Nos - Alex Zurdo.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Acá Entre Nos - Alex Zurdo.mp3"),
-  }, 
-  {
-    title: "Be Alright (Remix)", //42
-    artist: "Evan Craft, KB, Sam Rivera",
-    src: "songs/SpotiDownloader.com - Be Alright - Remix - Evan Craft.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Be Alright - Remix - Evan Craft.mp3"),
-    video: "videos/EvanCraft1.mp4",
   }, 
   {
     title: "Ríos de Luz",
@@ -464,40 +346,21 @@ const playlist = [
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - Gravy - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Gravy - Redimi2.mp3"),
-  },  
-  {
-    title: "Filipenses 1:6 - Extended Version", //48
-    artist: "Redimi2, Almighty",
-    src: "songs/SpotiDownloader.com - Filipenses 1_6 - Extended Version - Redimi2.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Filipenses 1_6 - Extended Version - Redimi2.mp3"),
-  },  
-  {
-    title: "Pa'lo",
-    artist: "Alex Zurdo, Funky",
-    src: "songs/SpotiDownloader.com - Pa'lo - Alex Zurdo.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Pa'lo - Alex Zurdo.mp3"),
-    video: "videos/AlexZurdo4.mp4",
   }, 
   {
-    title: "Cristo En La Casa", //50
+    title: "Cristo En La Casa", //29
     artist: "Madiel Lara, Redimi2",
     src: "songs/SpotiDownloader.com - Cristo En La Casa - Madiel Lara.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Cristo En La Casa - Madiel Lara.mp3"),
   }, 
   {
-    title: "Virtuosa",
-    artist: "Samuel Adrián",
-    src: "songs/SpotiDownloader.com - Virtuosa - Samuel Adrián.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Virtuosa - Samuel Adrián.mp3"),
-  }, 
-  {
-    title: "La Fiesta", //(Cicada) 52
+    title: "La Fiesta", //(Cicada) 30
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - La Fiesta - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - La Fiesta - Redimi2.mp3"),
   }, 
   {
-    title: "Locos Como Yo", //(too fresh) 53
+    title: "Locos Como Yo", //(too fresh) 31
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - Locos Como Yo - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Locos Como Yo - Redimi2.mp3"),
@@ -505,7 +368,7 @@ const playlist = [
     lrc: "LRC files/Locos Como Yo - Redimi2.lrc",
   },
     {
-    title: "Pa' Loco", //inabakumori 54
+    title: "Pa' Loco", //inabakumori 32
     artist: "Natan El Profeta",
     src: "songs/SpotiDownloader.com - Pa' Loco - Natan El Profeta.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Pa' Loco - Natan El Profeta.mp3"),
@@ -516,24 +379,12 @@ const playlist = [
     artist: "Madiel Lara",
     src: "songs/SpotiDownloader.com - WORK trabajando y Joseando - Madiel Lara.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - WORK trabajando y Joseando - Madiel Lara.mp3"),
-  },  
-  {
-    title: "Espera", //56
-    artist: "Natan El Profeta, Azaeloh",
-    src: "songs/Espera_spotdown.org.mp3",
-    cover: getMp3Art("songs/Espera_spotdown.org.mp3"),
   },   
   {
-    title: "Gozo feat. Redimi2 & Gaona", //57
+    title: "Gozo feat. Redimi2 & Gaona", //34
     artist: "Christian Ponce, Redimi2, Gaona",
     src: "songs/SpotiDownloader.com - Gozo feat. Redimi2 & Gaona - Christian Ponce.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Gozo feat. Redimi2 & Gaona - Christian Ponce.mp3"),
-  },   
-  {
-    title: "El Gozo De Dios", 
-    artist: "Tercer Cielo, Redimi2",
-    src: "songs/SpotiDownloader.com - El Gozo De Dios - Tercer Cielo.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - El Gozo De Dios - Tercer Cielo.mp3"),
   },    
   {
     title: "Otra Vez", 
@@ -543,88 +394,45 @@ const playlist = [
     video: "videos/MadielLara5.mp4"
   },     
   {
-    title: "Ofensivo y Escandaloso", //60
+    title: "Ofensivo y Escandaloso", //36
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - Ofensivo y Escandaloso - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Ofensivo y Escandaloso - Redimi2.mp3"),
-  },
-  {
-    title: "Precioso Regalo",//61
-    artist: "Zulmy Mejia",
-    src: "songs/SpotiDownloader.com - Precioso Regalo - Zulmy Mejia.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Precioso Regalo - Zulmy Mejia.mp3"),
   }, 
   {
-    title: "Madre Solo Una",//62
-    artist: "Agustin Amador",
-    src: "songs/SpotiDownloader.com - Madre Solo Una - Agustin Amador.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Madre Solo Una - Agustin Amador.mp3"),
-  }, 
-  {
-    title: "Un Ser Llamado Madre",//63
-    artist: "Los Voceros de Cristo",
-    src: "songs/SpotiDownloader.com - Un Ser Llamado Madre - Los Voceros de Cristo.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Un Ser Llamado Madre - Los Voceros de Cristo.mp3"),
-  }, 
-  {
-    title: "Madrecita",//64
-    artist: "Óscar Medina",
-    src: "songs/Madrecita_spotdown.org.mp3",
-    cover: getMp3Art("songs/Madrecita_spotdown.org.mp3"),
-  }, 
-  {
-    title: "Para Ti Mamá",//65
-    artist: "Anita Morán",
-    src: "songs/SpotiDownloader.com - Para Ti Mamá - Anita Morán.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Para Ti Mamá - Anita Morán.mp3"),
-  }, 
-  {
-    title: "Aleluya Amen",//66
-    artist: "Redimi2",
-    src: "songs/SpotiDownloader.com - Aleluya Amen - Redimi2.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Aleluya Amen - Redimi2.mp3"),
-  }, 
-  {
-    title: "NCB 20A",//67
+    title: "NCB 20A",//37
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - NCB 20A - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - NCB 20A - Redimi2.mp3"),
     video: "videos/Redimi9.mp4"
   }, 
   {
-    title: "Radikal 60",//68
+    title: "Radikal 60",//38
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - Radikal 60 - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Radikal 60 - Redimi2.mp3"),
     video: "videos/Redimi10.mp4"
   }, 
   {
-    title: "Acostumbrándome",//69
-    artist: "Vaes",
-    src: "songs/SpotiDownloader.com - Acostumbrándome - Vaes.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Acostumbrándome - Vaes.mp3"),
-    video: "videos/Vaes5.mp4"
-  }, 
-  {
-    title: "Dios Te Esta Mirando",//70
+    title: "Dios Te Esta Mirando",//39
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - Dios Te Esta Mirando - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Dios Te Esta Mirando - Redimi2.mp3"),
   },
   {
-    title: "Parabellum", //71
+    title: "Parabellum", //40
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - Parabellum - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Parabellum - Redimi2.mp3"),
   },
   {
-    title: "Cristales y Dictadores", //72
+    title: "Cristales y Dictadores", //41
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - Cristales y Dictadores - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Cristales y Dictadores - Redimi2.mp3"),
   },
   {
-    title: "EL INCOREGIBLE", //73
+    title: "EL INCOREGIBLE", //42
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - EL INCORREGIBLE - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - EL INCORREGIBLE - Redimi2.mp3"),
@@ -638,42 +446,42 @@ const playlist = [
     lrc: "LRC files/Bendecio - Redimi2.lrc"
   },
   {
-    title: "Sin Metales", //75
+    title: "Sin Metales", //44
     artist: "Madiel Lara, AJ Kallejero Ramos, AJ Ramos",
     src: "songs/SpotiDownloader.com - Sin Metales - Madiel Lara.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Sin Metales - Madiel Lara.mp3"),
     lrc: "LRC files/Sin Metales - Madiel Lara, AJ Kallejero Ramos, AJ Ramos.lrc",
   },
   {
-    title: "Lo Que Traigo Es Flow", //76
+    title: "Lo Que Traigo Es Flow", //45
     artist: "Funky",
     src: "songs/Lo Que Traigo Es Flow_spotdown.org.mp3",
     cover: getMp3Art("songs/Lo Que Traigo Es Flow_spotdown.org.mp3"),
     video: "videos/Funky2.mp4",
   },
   {
-    title: "Ay Dio Mio", //77
+    title: "Ay Dio Mio", //46
     artist: "Natan El Profeta, Madiel lara",
     src: "songs/SpotiDownloader.com - Ay Dio Mio - Remix - Natan El Profeta.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Ay Dio Mio - Remix - Natan El Profeta.mp3"),
     video: "videos/NatanElProfeta2.mp4",
   },
   {
-    title: "Album of the Year #1 Funkateer", //78
+    title: "Album of the Year #1 Funkateer", //47
     artist: "Bootsy Collins, Bootdullivan, Myra Washington",
     src: "songs/Album of the year.mp3",
     cover: getMp3Art("songs/Album of the year.mp3"),
     video: "videos/Bootsy1.mp4",
   },
   {
-    title: "Hundo P", //79
+    title: "Hundo P", //48
     artist: "Bootsy Collins, Fantaazma, Snoop Dogg",
     src: "songs/SpotiDownloader.com - Hundo P - Bootsy Collins.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Hundo P - Bootsy Collins.mp3"),
     video: "videos/Bootsy2.mp4",
   },
   {
-    title: "Bubble Pop", //80
+    title: "Bubble Pop", //49
     artist: "Bootsy Collins, Ice Cube, Fantaazma, Brother Nature",
     src: "songs/SpotiDownloader.com - Bubble Pop - Bootsy Collins.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Bubble Pop - Bootsy Collins.mp3"),
@@ -681,45 +489,45 @@ const playlist = [
     lrc: "LRC files/Bubble Pop - Bootsy Collins, Ice Cube, Fantaazma, Brother Nature.lrc",
   },
   {
-    title: "Jam On", //81
+    title: "Jam On", //50
     artist: "Bootsy Collins, Snoop Dogg, Brandon TAZ Niederaur",
     src: "songs/Jam On_spotdown.org.mp3",
     cover: getMp3Art("songs/Jam On_spotdown.org.mp3"),
   },
   {
-    title: "Mi Fe", //82
+    title: "Mi Fe", //51
     artist: "Natan El Profeta",
     src: "songs/SpotiDownloader.com - Mi Fe - Natan El Profeta.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Mi Fe - Natan El Profeta.mp3"),
   },
   {
-    title: "Raro", //83
+    title: "Raro", //52
     artist: "Natan El Profeta, Ander Bock",
     src: "songs/SpotiDownloader.com - Raro - Natan El Profeta.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Raro - Natan El Profeta.mp3"),
     //video: "videos/NatanElProfeta3.jpeg"
   },
   {
-    title: "Imparable", //84
+    title: "Imparable", //53
     artist: "Redimi2",
     src: "songs/Imparable_spotdown.org.mp3",
     cover: getMp3Art("songs/Imparable_spotdown.org.mp3"),
   },
   {
-    title: "Tengo que danzar", //85
+    title: "Tengo que danzar", //54
     artist: "Redimi2, Miel San Marcos",
     src: "songs/Tengo que danzar_spotdown.org.mp3",
     cover: getMp3Art("songs/Tengo que danzar_spotdown.org.mp3"),
   },
   {
-    title: "Revolú", //86
+    title: "Revolú", //55
     artist: "Redimi2",
     src: "songs/Revolú_spotdown.org.mp3",
     cover: getMp3Art("songs/Revolú_spotdown.org.mp3"),
     lrc: "LRC files/Revolú - Redimi2.lrc",
   },
   {
-    title: "Qué Maldición", //87
+    title: "Qué Maldición", //56
     artist: "Banda MS de Sergio Lizárraga, Snoop Dogg",
     src: "songs/SpotiDownloader.com - Qué Maldición - Banda MS de Sergio Lizárraga.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Qué Maldición - Banda MS de Sergio Lizárraga.mp3"),
@@ -727,14 +535,14 @@ const playlist = [
     lrc: "LRC files/Qué Maldición - Banda MS de Sergio Lizárraga, Snoop Dogg.lrc",
   },
   {
-    title: "Yo Soy Así", //88
+    title: "Yo Soy Así", //57
     artist: "Funky, Redimi2",
     src: "songs/SpotiDownloader.com - Yo Soy Así - Funky.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Yo Soy Así - Funky.mp3"),
     lrc: "LRC files/Yo Soy Así - Funky, Redimi2.lrc",
   }, 
   {
-    title: "After The Storm (feat. Tyler, The Creator & Bootsy Collins)", //89
+    title: "After The Storm (feat. Tyler, The Creator & Bootsy Collins)", //58
     artist: "Kali Uchis, Tyler, The Creator, Bootsy Collins",
     src: "songs/After The Storm (feat. Tyler, The Creator & Bootsy Collins)_spotdown.org.mp3",
     cover: getMp3Art("songs/After The Storm (feat. Tyler, The Creator & Bootsy Collins)_spotdown.org.mp3"),
@@ -742,42 +550,42 @@ const playlist = [
     lrc: "LRC files/After The Storm (feat. Tyler, The Creator & Bootsy Collins) - Kali Uchis, Tyler, The Creator, Bootsy Collins.lrc",
   }, 
   {
-    title: "Hit Da Pavement", //90
+    title: "Hit Da Pavement", //59
     artist: "7 Days Of Funk, DāM-FunK, Snoop Dogg",
     src: "songs/SpotiDownloader.com - Hit Da Pavement - 7 Days Of Funk.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Hit Da Pavement - 7 Days Of Funk.mp3"),
     lrc: "LRC files/Hit Da Pavement - 7 Days Of Funk, DāM-FunK, Snoop Dogg.lrc",
   }, 
   {
-    title: "Still D.R.E", //91
+    title: "Still D.R.E", //60
     artist: "Dr. Dre, Snoop Dogg",
     src: "songs/SpotiDownloader.com - Still D.R.E. - Dr. Dre.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Still D.R.E. - Dr. Dre.mp3"),
     lrc: "LRC files/Still D.R.E. - Dr. Dre, Snoop Dogg.lrc",
   }, 
   {
-    title: "The Next Episode", //92
+    title: "The Next Episode", //61
     artist: "Dr. Dre, Snoop Dogg",
     src: "songs/SpotiDownloader.com - The Next Episode - Dr. Dre.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - The Next Episode - Dr. Dre.mp3"),
     lrc: "LRC files/The Next Episode - Dr. Dre, Snoop Dogg.lrc",
   }, 
   {
-    title: "Gin and Juice", //93
+    title: "Gin and Juice", //62
     artist: "Snoop Dogg, Tha Dogg Pound, The Dramatics",
     src: "songs/SpotiDownloader.com - Gin and Juice - Snoop Dogg.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Gin and Juice - Snoop Dogg.mp3"),
     lrc: "LRC files/Gin and Juice - Snoop Dogg.lrc",
   }, 
   {
-    title: "Doggy Dogg World", //94
+    title: "Doggy Dogg World", //63
     artist: "Snoop Dogg, Tha Dogg Pound, The Dramatics",
     src: "songs/SpotiDownloader.com - Doggy Dogg World - Snoop Dogg.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Doggy Dogg World - Snoop Dogg.mp3"),
     lrc: "LRC files/Doggy Dogg World - Snoop Dogg, Tha Dogg Pound, The Dramatics.lrc",
   }, 
   {
-    title: "Hollywood (feat. Snoop Dogg & Jamie Principle)", //95
+    title: "Hollywood (feat. Snoop Dogg & Jamie Principle)", //64
     artist: "Gorillaz, Snoop Dogg, Jamie Principle",
     src: "songs/Hollywood (feat. Snoop Dogg & Jamie Principle)_spotdown.org.mp3",
     cover: getMp3Art("songs/Hollywood (feat. Snoop Dogg & Jamie Principle)_spotdown.org.mp3"),
@@ -785,14 +593,14 @@ const playlist = [
     lrc: "LRC files/Hollywood (feat. Snoop Dogg & Jamie Principle) - Gorillaz, Snoop Dogg, Jamie Principle.lrc",
   }, 
   {
-    title: "Sumthin Like This Night", //96
+    title: "Sumthin Like This Night", //65
     artist: "Snoop Dogg, Gorillaz",
     src: "songs/SpotiDownloader.com - Sumthin Like This Night - Snoop Dogg.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Sumthin Like This Night - Snoop Dogg.mp3"),
     lrc: "LRC files/Sumthin Like This Night - Snoop Dogg, Gorillaz.lrc",
   }, 
   {
-    title: "Clint Eastwood", //97
+    title: "Clint Eastwood", //66
     artist: "Gorillaz, Del The Funky Homosapien",
     src: "songs/SpotiDownloader.com - Clint Eastwood - Gorillaz.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Clint Eastwood - Gorillaz.mp3"),
@@ -800,7 +608,7 @@ const playlist = [
     lrc: "LRC files/Clint Eastwood - Gorillaz, Del The Funky Homosapien.lrc",
   }, 
   {
-    title: "Rock the House", //98
+    title: "Rock the House", //67
     artist: "Gorillaz, Del The Funky Homosapien",
     src: "songs/SpotiDownloader.com - Rock the House - Gorillaz.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Rock the House - Gorillaz.mp3"),
@@ -808,7 +616,7 @@ const playlist = [
     lrc: "LRC files/Rock the House - Gorillaz, Del The Funky Homosapien.lrc",
   }, 
   {
-    title: "Captain Chicken (feat. Del The Funky Homosapien)", //99
+    title: "Captain Chicken (feat. Del The Funky Homosapien)", //68
     artist: "Gorillaz, Del The Funky Homosapien",
     src: "songs/SpotiDownloader.com - Captain Chicken (feat. Del The Funky Homosapien) - Gorillaz.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Captain Chicken (feat. Del The Funky Homosapien) - Gorillaz.mp3"),
@@ -816,44 +624,22 @@ const playlist = [
     lrc: "LRC files/Captain Chicken (feat. Del The Funky Homosapien) - Gorillaz, Del The Funky Homosapien.lrc",
   }, 
   {
-    title: "Rico", //100
+    title: "Rico", //69
     artist: "Madiel Lara",
     src: "songs/SpotiDownloader.com - Rico - Madiel Lara.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Rico - Madiel Lara.mp3"),
     video: "videos/MadielLara10.mp4",
     lrc: "LRC files/Rico - Madiel Lara.lrc",
-  }, 
-  {
-    title: "Agradecido", //101
-    artist: "Oasis Ministry, Madiel Lara",
-    src: "songs/SpotiDownloader.com - Agradecido - Oasis Ministry.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Agradecido - Oasis Ministry.mp3"),
-    video: "videos/Oasis1.mp4",
-    lrc: "LRC files/Agradecido - Oasis Ministry, Madiel Lara.lrc",
   },
   {
-    title: "Mi Tío Snoop (feat. Snoop Dogg)", //102
+    title: "Mi Tío Snoop (feat. Snoop Dogg)", //70
     artist: "Alemán, Snoop Dogg",
     src: "songs/SpotiDownloader.com - Mi Tío Snoop (feat. Snoop Dogg) - Alemán.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Mi Tío Snoop (feat. Snoop Dogg) - Alemán.mp3"),
     lrc: "LRC files/Mi Tío Snoop (feat. Snoop Dogg) - Alemán, Snoop Dogg.lrc",
-  },
-  {
-    title: "Bye Bye", //103
-    artist: "Musiko, Pedro Pablo Quintero, FLEIVA MUSIC",
-    src: "songs/SpotiDownloader.com - Bye Bye - Musiko.mp3",
-    cover: getMp3Art("songs/SpotiDownloader.com - Bye Bye - Musiko.mp3"),
-    lrc: "LRC files/Bye Bye - Musiko, Pablo.lrc",
-  },  
-  {
-    title: "Pastor Sigue Luchando (Pista Karaoke)", //104
-    artist: "Salmista Wilmer Medina Flores",
-    src: "songs/Wilmer Medina Flores - Pastor Sigue Luchando (Pista Karaoke).mp3",
-    cover: getMp3Art("songs/Wilmer Medina Flores - Pastor Sigue Luchando (Pista Karaoke).mp3"),
-    lrc: "LRC files/Pastor Sigue Luchando.lrc",
   }, 
   {
-    title: "MOMENTUM", //105
+    title: "MOMENTUM", //71
     artist: "Redimi2",
     src: "songs/SpotiDownloader.com - MOMENTUM - Redimi2.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - MOMENTUM - Redimi2.mp3"),
@@ -861,88 +647,88 @@ const playlist = [
     lrc: "LRC files/MOMENTUM - Redimi2.lrc",
   },
   {
-    title: "Cracker Island (feat. Thundercat)", //106
+    title: "Cracker Island (feat. Thundercat)", //72
     artist: "Gorillaz, Thundercat",
     src: "songs/Gorillaz, Thundercat - Cracker Island (feat. Thundercat) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Thundercat - Cracker Island (feat. Thundercat) (SPOTISAVER).mp3"),
     video: "videos/Gorillaz2.mp4",
   },
   {
-    title: "DARE (feat. Shaun Ryder & Roses Gabor)", //107
+    title: "DARE (feat. Shaun Ryder & Roses Gabor)", //73
     artist: "Gorillaz, Shaun Ryder, Roses Gabor",
     src: "songs/Gorillaz, Shaun Ryder, Roses Gabor - DARE (feat. Shaun Ryder & Roses Gabor) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Shaun Ryder, Roses Gabor - DARE (feat. Shaun Ryder & Roses Gabor) (SPOTISAVER).mp3"),
   },
   {
-    title: "Nuthin' But A G Thang", //108
+    title: "Nuthin' But A G Thang", //74
     artist: "Dr. Dre, Snoop Dogg",
     src: "songs/Dr. Dre, Snoop Dogg - Nuthin' But A G Thang (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Dr. Dre, Snoop Dogg - Nuthin' But A G Thang (SPOTISAVER).mp3"),
   },
   {
-    title: "Feel Good Inc.", //109
+    title: "Feel Good Inc.", //75
     artist: "Gorillaz, De La Soul",
     src: "songs/Gorillaz, De La Soul - Feel Good Inc. (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, De La Soul - Feel Good Inc. (SPOTISAVER).mp3"),
     video: "videos/Gorillaz3.mp4",
   },
   {
-    title: "Love It or Hate It", //110
+    title: "Love It or Hate It", //76
     artist: "The Game, Snoop Dogg, Sela V",
     src: "songs/The Game, Snoop Dogg, Sela V - Love It or Hate It (SPOTISAVER).mp3",
     cover: getMp3Art("songs/The Game, Snoop Dogg, Sela V - Love It or Hate It (SPOTISAVER).mp3"),
   },
   {
-    title: "Get out Your Ear's Way", //111
+    title: "Get out Your Ear's Way", //77
     artist: "Lachy Doley, Bootsy Collins",
     src: "songs/Lachy Doley, Bootsy Collins - Get out Your Ear's Way (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Lachy Doley, Bootsy Collins - Get out Your Ear's Way (SPOTISAVER).mp3"),
   },
   {
-    title: "Toyz N Da Hood", //112
+    title: "Toyz N Da Hood", //78
     artist: "Snoop Dogg, Bootsy Collins",
     src: "songs/Snoop Dogg, Bootsy Collins - Toyz N Da Hood (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Bootsy Collins - Toyz N Da Hood (SPOTISAVER).mp3"),
   },
   {
-    title: "Can I Get A Flicc Witchu", //113
+    title: "Can I Get A Flicc Witchu", //79
     artist: "Snoop Dogg, Bootsy Collins",
     src: "songs/Snoop Dogg, Bootsy Collins - Can I Get A Flicc Witchu (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Bootsy Collins - Can I Get A Flicc Witchu (SPOTISAVER).mp3"),
   },
   {
-    title: "Love Gangsta", //114
+    title: "Love Gangsta", //80
     artist: "Bootsy Collins, Colin Rich, Dazz",
     src: "songs/Bootsy Collins, Colin Rich, Dazz - Love Gangsta (feat. Snoop Dogg, Dazz & Colin Rich) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Bootsy Collins, Colin Rich, Dazz - Love Gangsta (feat. Snoop Dogg, Dazz & Colin Rich) (SPOTISAVER).mp3"),
   },
   {
-    title: "Drop It Like It's Hot", //115
+    title: "Drop It Like It's Hot", //81
     artist: "Snoop Dogg, Pharrell Williams",
     src: "songs/Snoop Dogg, Pharrell Williams - Drop It Like It's Hot (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Pharrell Williams - Drop It Like It's Hot (SPOTISAVER).mp3"),
   },
   {
-    title: "On Melancholy Hill", //116
+    title: "On Melancholy Hill", //82
     artist: "Gorillaz",
     src: "songs/Gorillaz - On Melancholy Hill (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz - On Melancholy Hill (SPOTISAVER).mp3"),
   },
   {
-    title: "She's My Collar (feat. Kali Uchis)", //117
+    title: "She's My Collar (feat. Kali Uchis)", //83
     artist: "Gorillaz, Kali Uchis",
     src: "songs/Gorillaz, Kali Uchis - She's My Collar (feat. Kali Uchis) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Kali Uchis - She's My Collar (feat. Kali Uchis) (SPOTISAVER).mp3"),
   },
   {
-    title: "19-2000", //118
+    title: "19-2000", //84
     artist: "Gorillaz, Miho Hatori, Tina Weymouth",
     src: "songs/Gorillaz, Miho Hatori, Tina Weymouth - 19-2000 (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Miho Hatori, Tina Weymouth - 19-2000 (SPOTISAVER).mp3"),
     video: "videos/Gorillaz4.mp4",
   },
   {
-    title: "Tranz", //119
+    title: "Tranz", //85
     artist: "Gorillaz",
     src: "songs/Gorillaz - Tranz (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz - Tranz (SPOTISAVER).mp3"),
@@ -950,164 +736,164 @@ const playlist = [
     lrc: "LRC files/Tranz - Gorillaz.lrc",
   },
   {
-    title: "Snoop Will Make You Dance", //120
+    title: "Snoop Will Make You Dance", //86
     artist: "Snoop Dogg",
     src: "songs/Snoop Dogg - Snoop Will Make You Dance (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg - Snoop Will Make You Dance (SPOTISAVER).mp3"),
   },
   {
-    title: "Snoop D.O. Double G", //121
+    title: "Snoop D.O. Double G", //87
     artist: "Snoop Dogg",
     src: "songs/Snoop Dogg - Snoop D.O. Double G (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg - Snoop D.O. Double G (SPOTISAVER).mp3"),
   },
   {
-    title: "Me N The Boyz", //122
+    title: "Me N The Boyz", //88
     artist: "Kurupt, DJ Battlecat, Snoop Dogg",
     src: "songs/Kurupt, DJ Battlecat, Snoop Dogg - Me N The Boyz (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Kurupt, DJ Battlecat, Snoop Dogg - Me N The Boyz (SPOTISAVER).mp3"),
   },
   {
-    title: "Pac-Man (feat. ScHoolboy Q)", //123
+    title: "Pac-Man (feat. ScHoolboy Q)", //89
     artist: "Gorillaz, ScHoolboy Q",
     src: "songs/Gorillaz, ScHoolboy Q - Pac-Man (feat. ScHoolboy Q) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, ScHoolboy Q - Pac-Man (feat. ScHoolboy Q) (SPOTISAVER).mp3"),
   },
   {
-    title: "Strange Timez (feat. Robert Smith)", //124
+    title: "Strange Timez (feat. Robert Smith)", //90
     artist: "Gorillaz, Robert Smith",
     src: "songs/Gorillaz, Robert Smith - Strange Timez (feat. Robert Smith) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Robert Smith - Strange Timez (feat. Robert Smith) (SPOTISAVER).mp3"),
   },
   {
-    title: "Just A Baby Boy", //125
+    title: "Just A Baby Boy", //91
     artist: "Snoop Dogg, Tyrese, Mr. Tan",
     src: "songs/Snoop Dogg - Just A Baby Boy (Official Music Video) ft. Tyrese, Mr. Tan - SnoopDoggVEVO.mp3",
     cover: getMp3Art("songs/Snoop Dogg - Just A Baby Boy (Official Music Video) ft. Tyrese, Mr. Tan - SnoopDoggVEVO.mp3"),
   },
   {
-    title: "DARE", //126
+    title: "DARE", //92
     artist: "Gorillaz",
     src: "songs/Gorillaz - DARE (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz - DARE (SPOTISAVER).mp3"),
   },
   {
-    title: "El Mañana", //127
+    title: "El Mañana", //93
     artist: "Gorillaz",
     src: "songs/Gorillaz - El Mañana (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz - El Mañana (SPOTISAVER).mp3"),
   },
   {
-    title: "California Love - Original Version", //128
+    title: "California Love - Original Version", //94
     artist: "2Pac, Roger, Dr. Dre",
     src: "songs/2Pac, Roger, Dr. Dre - California Love - Original Version (SPOTISAVER).mp3",
     cover: getMp3Art("songs/2Pac, Roger, Dr. Dre - California Love - Original Version (SPOTISAVER).mp3"),
   },
   {
-    title: "Mi Tío Snoop (feat. Snoop Dogg)", //129
+    title: "Mi Tío Snoop (feat. Snoop Dogg)", //95
     artist: "Alemán, Snoop Dogg",
     src: "songs/Alemán, Snoop Dogg - Mi Tío Snoop (feat. Snoop Dogg) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Alemán, Snoop Dogg - Mi Tío Snoop (feat. Snoop Dogg) (SPOTISAVER).mp3"),
   },
   {
-    title: "Bootzilla", //130
+    title: "Bootzilla", //96
     artist: "Bootsy Collins",
     src: "songs/Bootsy Collins - Bootzilla (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Bootsy Collins - Bootzilla (SPOTISAVER).mp3"),
   },
   {
-    title: "The Pinocchio Theory", //131
+    title: "The Pinocchio Theory", //97
     artist: "Bootsy Collins",
     src: "songs/Bootsy Collins - The Pinocchio Theory (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Bootsy Collins - The Pinocchio Theory (SPOTISAVER).mp3"),
   },
   {
-    title: "Fuck You", //132
+    title: "Fuck You", //98
     artist: "Dr. Dre, Devin The Dude, Snoop Dogg",
     src: "songs/Dr. Dre, Devin The Dude, Snoop Dogg - Fuck You (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Dr. Dre, Devin The Dude, Snoop Dogg - Fuck You (SPOTISAVER).mp3"),
   },
   {
-    title: "Forgot About Dre", //133
+    title: "Forgot About Dre", //99
     artist: "Dr. Dre, Eminem",
     src: "songs/Dr. Dre, Eminem - Forgot About Dre (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Dr. Dre, Eminem - Forgot About Dre (SPOTISAVER).mp3"),
   },
   {
-    title: "Bitch Niggaz", //134
+    title: "Bitch Niggaz", //100
     artist: "Dr. Dre, Hittman, Six-Two",
     src: "songs/Dr. Dre, Hittman, Six-Two - Bitch Niggaz (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Dr. Dre, Hittman, Six-Two - Bitch Niggaz (SPOTISAVER).mp3"),
   },
   {
-    title: "Fuck Wit Dre Day (And Everybody's Celebratin')", //135
+    title: "Fuck Wit Dre Day (And Everybody's Celebratin')", //101
     artist: "Dr. Dre, Snoop Dogg, RBX",
     src: "songs/Dr. Dre, Snoop Dogg, RBX - Fuck Wit Dre Day (And Everybody's Celebratin') (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Dr. Dre, Snoop Dogg, RBX - Fuck Wit Dre Day (And Everybody's Celebratin') (SPOTISAVER).mp3"),
   },
   {
-    title: "A Man Without Love", //136
+    title: "A Man Without Love", //102
     artist: "Engelbert Humperdinck",
     src: "songs/Engelbert Humperdinck - A Man Without Love (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Engelbert Humperdinck - A Man Without Love (SPOTISAVER).mp3"),
   },
   {
-    title: "U Say (feat. Tyler, The Creator & Jay Prince)", //137
+    title: "U Say (feat. Tyler, The Creator & Jay Prince)", //103
     artist: "GoldLink, Tyler, The Creator, Jay Prince",
     src: "songs/GoldLink, Tyler, The Creator, Jay Prince - U Say (feat. Tyler, The Creator & Jay Prince) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/GoldLink, Tyler, The Creator, Jay Prince - U Say (feat. Tyler, The Creator & Jay Prince) (SPOTISAVER).mp3"),
   },
   {
-    title: "Left Hand Suzuki Method", //138
+    title: "Left Hand Suzuki Method", //104
     artist: "Gorillaz",
     src: "songs/Gorillaz - Left Hand Suzuki Method (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz - Left Hand Suzuki Method (SPOTISAVER).mp3"),
   },
   {
-    title: "The Tired Influencer", //139
+    title: "The Tired Influencer", //105
     artist: "Gorillaz",
     src: "songs/Gorillaz - The Tired Influencer (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz - The Tired Influencer (SPOTISAVER).mp3"),
     video: "videos/Gorillaz2.mp4",
   },
   {
-    title: "Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar)", //140
+    title: "Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar)", //106
     artist: "Gorillaz, Bizarrap, Kara Jackson",
     src: "songs/Gorillaz, Bizarrap, Kara Jackson - Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Bizarrap, Kara Jackson - Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) (SPOTISAVER).mp3"),
   },
   {
-    title: "Stylo (feat. Mos Def and Bobby Womack)", //141
+    title: "Stylo (feat. Mos Def and Bobby Womack)", //107
     artist: "Gorillaz, Bobby Womack, Mos Def",
     src: "songs/Gorillaz, Bobby Womack, Mos Def - Stylo (feat. Mos Def and Bobby Womack) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Bobby Womack, Mos Def - Stylo (feat. Mos Def and Bobby Womack) (SPOTISAVER).mp3"),
   },
   {
-    title: "The Pink Phantom (feat. Elton John and 6LACK)", //142
+    title: "The Pink Phantom (feat. Elton John and 6LACK)", //108
     artist: "Gorillaz, Elton John, 6LACK",
     src: "songs/Gorillaz, Elton John, 6LACK - The Pink Phantom (feat. Elton John and 6LACK) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Elton John, 6LACK - The Pink Phantom (feat. Elton John and 6LACK) (SPOTISAVER).mp3"),
   },
   {
-    title: "Welcome to the World of the Plastic Beach (feat. Snoop Dogg and Hypnotic Brass Ensemble)", //143
+    title: "Welcome to the World of the Plastic Beach (feat. Snoop Dogg and Hypnotic Brass Ensemble)", //109
     artist: "Gorillaz, Hypnotic Brass Ensemble, Snoop Dogg",
     src: "songs/Gorillaz, Hypnotic Brass Ensemble, Snoop Dogg - Welcome to the World of the Plastic Beach (feat. Snoop Dogg and Hypnotic Brass Ensemble) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Hypnotic Brass Ensemble, Snoop Dogg - Welcome to the World of the Plastic Beach (feat. Snoop Dogg and Hypnotic Brass Ensemble) (SPOTISAVER).mp3"),
   },
   {
-    title: "Plastic Beach (feat. Mick Jones and Paul Simonon)", //144
+    title: "Plastic Beach (feat. Mick Jones and Paul Simonon)", //110
     artist: "Gorillaz, Mick Jones, Paul Simonon",
     src: "songs/Gorillaz, Mick Jones, Paul Simonon - Plastic Beach (feat. Mick Jones and Paul Simonon) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Mick Jones, Paul Simonon - Plastic Beach (feat. Mick Jones and Paul Simonon) (SPOTISAVER).mp3"),
   },
   {
-    title: "Aries (feat. Peter Hook and Georgia)", //145
+    title: "Aries (feat. Peter Hook and Georgia)", //111
     artist: "Gorillaz, Peter Hook, Georgia",
     src: "songs/Gorillaz, Peter Hook, Georgia - Aries (feat. Peter Hook and Georgia) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Peter Hook, Georgia - Aries (feat. Peter Hook and Georgia) (SPOTISAVER).mp3"),
   },
   {
-    title: "Hollywood (feat. Snoop Dogg & Jamie Principle)", //146
+    title: "Hollywood (feat. Snoop Dogg & Jamie Principle)", //112
     artist: "Gorillaz, Snoop Dogg, Jamie Principle",
     src: "songs/Gorillaz, Snoop Dogg, Jamie Principle - Hollywood (feat. Snoop Dogg & Jamie Principle) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Snoop Dogg, Jamie Principle - Hollywood (feat. Snoop Dogg & Jamie Principle) (SPOTISAVER).mp3"),
@@ -1115,337 +901,337 @@ const playlist = [
     lrc: "LRC files/Hollywood (feat. Snoop Dogg & Jamie Principle) - Gorillaz, Snoop Dogg, Jamie Principle.lrc",
   },
   {
-    title: "Oil (feat. Stevie Nicks)", //147
+    title: "Oil (feat. Stevie Nicks)", //113
     artist: "Gorillaz, Stevie Nicks",
     src: "songs/Gorillaz, Stevie Nicks - Oil (feat. Stevie Nicks) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Stevie Nicks - Oil (feat. Stevie Nicks) (SPOTISAVER).mp3"),
     video: "videos/Gorillaz2.mp4",
   },
   {
-    title: "Momentary Bliss (feat. slowthai and Slaves)", //148
+    title: "Momentary Bliss (feat. slowthai and Slaves)", //114
     artist: "Gorillaz, slowthai, SOFT PLAY",
     src: "songs/Gorillaz, slowthai, SOFT PLAY - Momentary Bliss (feat. slowthai and Slaves) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, slowthai, SOFT PLAY - Momentary Bliss (feat. slowthai and Slaves) (SPOTISAVER).mp3"),
   },
   {
-    title: "Rapp Snitch Knishes", //149
+    title: "Rapp Snitch Knishes", //115
     artist: "MF DOOM, Mr. Fantastik",
     src: "songs/MF DOOM, Mr. Fantastik - Rapp Snitch Knishes (SPOTISAVER).mp3",
     cover: getMp3Art("songs/MF DOOM, Mr. Fantastik - Rapp Snitch Knishes (SPOTISAVER).mp3"),
   },
   {
-    title: "Ms. Jackson", //150
+    title: "Ms. Jackson", //116
     artist: "Outkast",
     src: "songs/Outkast - Ms. Jackson (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Outkast - Ms. Jackson (SPOTISAVER).mp3"),
   },
   {
-    title: "Cash In Cash Out", //151
+    title: "Cash In Cash Out", //117
     artist: "Pharrell Williams, 21 Savage, Tyler, The Creator",
     src: "songs/Pharrell Williams, 21 Savage, Tyler, The Creator - Cash In Cash Out (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Pharrell Williams, 21 Savage, Tyler, The Creator - Cash In Cash Out (SPOTISAVER).mp3"),
   },
   {
-    title: "Murder Was The Case", //152
+    title: "Murder Was The Case", //118
     artist: "Snoop Dogg",
     src: "songs/Snoop Dogg - Murder Was The Case (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg - Murder Was The Case (SPOTISAVER).mp3"),
   },
   {
-    title: "Signs", //153
+    title: "Signs", //119
     artist: "Snoop Dogg, Charlie Wilson, Justin Timberlake",
     src: "songs/Snoop Dogg, Charlie Wilson, Justin Timberlake - Signs (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Charlie Wilson, Justin Timberlake - Signs (SPOTISAVER).mp3"),
   },
   {
-    title: "Sweat - Snoop Dogg vs David Guetta Remix", //154
+    title: "Sweat - Snoop Dogg vs David Guetta Remix", //120
     artist: "Snoop Dogg, David Guetta",
     src: "songs/Snoop Dogg, David Guetta - Sweat - Snoop Dogg vs David Guetta Remix (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, David Guetta - Sweat - Snoop Dogg vs David Guetta Remix (SPOTISAVER).mp3"),
   },
   {
-    title: "Just Dippin'", //155
+    title: "Just Dippin'", //121
     artist: "Snoop Dogg, Dr. Dre, Jewell",
     src: "songs/Snoop Dogg, Dr. Dre, Jewell - Just Dippin' (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Dr. Dre, Jewell - Just Dippin' (SPOTISAVER).mp3"),
   },
   {
-    title: "Last Dance With Mary Jane (feat. Tom Petty & Jelly Roll)", //156
+    title: "Last Dance With Mary Jane (feat. Tom Petty & Jelly Roll)", //122
     artist: "Snoop Dogg, Dr. Dre, Tom Petty",
     src: "songs/Snoop Dogg, Dr. Dre, Tom Petty - Last Dance With Mary Jane (feat. Tom Petty & Jelly Roll) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Dr. Dre, Tom Petty - Last Dance With Mary Jane (feat. Tom Petty & Jelly Roll) (SPOTISAVER).mp3"),
   },
   {
-    title: "No Ticcet Needed", //157
+    title: "No Ticcet Needed", //123
     artist: "Snoop Dogg, Kanobby",
     src: "songs/Snoop Dogg, Kanobby - No Ticcet Needed (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Kanobby - No Ticcet Needed (SPOTISAVER).mp3"),
     video: "videos/SnoopDogg2.mp4",
   },
   {
-    title: "Ain’t No Fun (If The Homies Can’t Have None)", //158
+    title: "Ain’t No Fun (If The Homies Can’t Have None)", //124
     artist: "Snoop Dogg, Nate Dogg, Warren G",
     src: "songs/Snoop Dogg, Nate Dogg, Warren G - Ain’t No Fun (If The Homies Can’t Have None) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Nate Dogg, Warren G - Ain’t No Fun (If The Homies Can’t Have None) (SPOTISAVER).mp3"),
   },
   {
-    title: "Beautiful", //159
+    title: "Beautiful", //125
     artist: "Snoop Dogg, Pharrell Williams, Charlie Wilson",
     src: "songs/Snoop Dogg, Pharrell Williams, Charlie Wilson - Beautiful (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Pharrell Williams, Charlie Wilson - Beautiful (SPOTISAVER).mp3"),
   },
   {
-    title: "That's That Shit", //160
+    title: "That's That Shit", //126
     artist: "Snoop Dogg, R. Kelly",
     src: "songs/Snoop Dogg, R. Kelly - That's That Shit (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, R. Kelly - That's That Shit (SPOTISAVER).mp3"),
   },
   {
-    title: "Bitch Please", //161
+    title: "Bitch Please", //127
     artist: "Snoop Dogg, Xzibit",
     src: "songs/Snoop Dogg, Xzibit - Bitch Please (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Xzibit - Bitch Please (SPOTISAVER).mp3"),
   },
   {
-    title: "Black and Yellow (feat. Juicy J, Snoop Dogg & T-Pain) - G-Mix", //162
+    title: "Black and Yellow (feat. Juicy J, Snoop Dogg & T-Pain) - G-Mix", //128
     artist: "Wiz Khalifa, Juicy J, Snoop Dogg",
     src: "songs/Wiz Khalifa, Juicy J, Snoop Dogg - Black and Yellow (feat. Juicy J, Snoop Dogg & T-Pain) - G-Mix (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Wiz Khalifa, Juicy J, Snoop Dogg - Black and Yellow (feat. Juicy J, Snoop Dogg & T-Pain) - G-Mix (SPOTISAVER).mp3"),
   },
   {
-    title: "All About U (ft. Nate Dogg, Snoop Dogg, Fatal, Yani Hadati)", //163
+    title: "All About U (ft. Nate Dogg, Snoop Dogg, Fatal, Yani Hadati)", //129
     artist: "2Pac, Yaki Kadafi, Snoop Dogg",
     src: "songs/2Pac, Yaki Kadafi, Snoop Dogg - All About U (ft. Nate Dogg, Snoop Dogg, Fatal, Yani Hadati) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/2Pac, Yaki Kadafi, Snoop Dogg - All About U (ft. Nate Dogg, Snoop Dogg, Fatal, Yani Hadati) (SPOTISAVER).mp3"),
   },
   {
-    title: "Doomsday", //164
+    title: "Doomsday", //130
     artist: "MF DOOM, Pebbles The Invisible Girl",
     src: "songs/MF DOOM, Pebbles The Invisible Girl - Doomsday (SPOTISAVER).mp3",
     cover: getMp3Art("songs/MF DOOM, Pebbles The Invisible Girl - Doomsday (SPOTISAVER).mp3"),
   },
   {
-    title: "Wat U Do To Me", //165
+    title: "Wat U Do To Me", //131
     artist: "Kurupt, DJ Battlecat, Snoop Dogg",
     src: "songs/Kurupt, DJ Battlecat, Snoop Dogg - Wat U Do To Me (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Kurupt, DJ Battlecat, Snoop Dogg - Wat U Do To Me (SPOTISAVER).mp3"),
   },
   {
-    title: "Fantastic Voyage", //166
+    title: "Fantastic Voyage", //132
     artist: "Coolio",
     src: "songs/Coolio - Fantastic Voyage (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Coolio - Fantastic Voyage (SPOTISAVER).mp3"),
   },
   {
-    title: "Can't C Me", //167
+    title: "Can't C Me", //133
     artist: "2Pac",
     src: "songs/2Pac - Can't C Me (SPOTISAVER).mp3",
     cover: getMp3Art("songs/2Pac - Can't C Me (SPOTISAVER).mp3")
   },
   {
-    title: "Heaven Ain't Hard 2 Find", //168
+    title: "Heaven Ain't Hard 2 Find", //134
     artist: "2Pac",
     src: "songs/2Pac - Heaven Ain't Hard 2 Find (SPOTISAVER).mp3",
     cover: getMp3Art("songs/2Pac - Heaven Ain't Hard 2 Find (SPOTISAVER).mp3")
   },
   {
-    title: "To Live & Die In L.A.", //169
+    title: "To Live & Die In L.A.", //135
     artist: "2Pac",
     src: "songs/2Pac - To Live & Die In L.A. (SPOTISAVER).mp3",
     cover: getMp3Art("songs/2Pac - To Live & Die In L.A. (SPOTISAVER).mp3")
   },
   {
-    title: "I Get Around", //170
+    title: "I Get Around", //136
     artist: "2Pac, Digital Underground",
     src: "songs/2Pac, Digital Underground - I Get Around (SPOTISAVER).mp3",
     cover: getMp3Art("songs/2Pac, Digital Underground - I Get Around (SPOTISAVER).mp3")
   },
   {
-    title: "Thug Passion (ft. Jewell, Outlawz, The Storm)", //171
+    title: "Thug Passion (ft. Jewell, Outlawz, The Storm)", //137
     artist: "2Pac, Jewell, Storm",
     src: "songs/2Pac, Jewell, Storm - Thug Passion (ft. Jewell, Outlawz, The Storm) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/2Pac, Jewell, Storm - Thug Passion (ft. Jewell, Outlawz, The Storm) (SPOTISAVER).mp3")
   },
   {
-    title: "Enjoy N Life", //172
+    title: "Enjoy N Life", //138
     artist: "Big Syke",
     src: "songs/Big Syke - Enjoy N Life (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Big Syke - Enjoy N Life (SPOTISAVER).mp3")
   },
   {
-    title: "No Diggity", //173
+    title: "No Diggity", //139
     artist: "Blackstreet, Dr. Dre, Queen Pen",
     src: "songs/Blackstreet, Dr. Dre, Queen Pen - No Diggity (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Blackstreet, Dr. Dre, Queen Pen - No Diggity (SPOTISAVER).mp3")
   },
   {
-    title: "Slide Eazy", //174
+    title: "Slide Eazy", //140
     artist: "Bootsy Collins, Ellis Hall",
     src: "songs/Bootsy Collins, Ellis Hall - Slide Eazy (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Bootsy Collins, Ellis Hall - Slide Eazy (SPOTISAVER).mp3")
   },
   {
-    title: "Chocolate Caramel Angel", //175
+    title: "Chocolate Caramel Angel", //141
     artist: "Bootsy Collins, Faith Daniels, Ronni Racket",
     src: "songs/Bootsy Collins, Faith Daniels, Ronni Racket - Chocolate Caramel Angel (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Bootsy Collins, Faith Daniels, Ronni Racket - Chocolate Caramel Angel (SPOTISAVER).mp3")
   },
   {
-    title: "The Jazz Greats (A Tribute To Jazz)", //176
+    title: "The Jazz Greats (A Tribute To Jazz)", //142
     artist: "Bootsy Collins, George Duke, Ron Carter",
     src: "songs/Bootsy Collins, George Duke, Ron Carter - The Jazz Greats (A Tribute To Jazz) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Bootsy Collins, George Duke, Ron Carter - The Jazz Greats (A Tribute To Jazz) (SPOTISAVER).mp3")
   },
   {
-    title: "Hip Hop @ Funk U", //177
+    title: "Hip Hop @ Funk U", //143
     artist: "Bootsy Collins, Ice Cube, Snoop Dogg",
     src: "songs/Bootsy Collins, Ice Cube, Snoop Dogg - Hip Hop @ Funk U (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Bootsy Collins, Ice Cube, Snoop Dogg - Hip Hop @ Funk U (SPOTISAVER).mp3")
   },
   {
-    title: "Ladies Nite", //178
+    title: "Ladies Nite", //144
     artist: "Bootsy Collins, MC Eiht, BlvckSeeds",
     src: "songs/Bootsy Collins, MC Eiht, BlvckSeeds - Ladies Nite (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Bootsy Collins, MC Eiht, BlvckSeeds - Ladies Nite (SPOTISAVER).mp3")
   },
   {
-    title: "Ooh La La", //179
+    title: "Ooh La La", //145
     artist: "Coolio",
     src: "songs/Coolio - Ooh La La (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Coolio - Ooh La La (SPOTISAVER).mp3")
   },
   {
-    title: "The Real Slim Shady", //180
+    title: "The Real Slim Shady", //146
     artist: "Eminem",
     src: "songs/Eminem - The Real Slim Shady (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Eminem - The Real Slim Shady (SPOTISAVER).mp3")
   },
   {
-    title: "Without Me", //181
+    title: "Without Me", //147
     artist: "Eminem",
     src: "songs/Eminem - Without Me (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Eminem - Without Me (SPOTISAVER).mp3")
   },
   {
-    title: "Tomorrow Comes Today", //182
+    title: "Tomorrow Comes Today", //148
     artist: "Gorillaz",
     src: "songs/Gorillaz - Tomorrow Comes Today (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz - Tomorrow Comes Today (SPOTISAVER).mp3"),
     video: "videos/Gorillaz4.mp4"
   },
   {
-    title: "The Happy Dictator (feat. Sparks)", //183
+    title: "The Happy Dictator (feat. Sparks)", //149
     artist: "Gorillaz, Sparks",
     src: "songs/Gorillaz, Sparks - The Happy Dictator (feat. Sparks) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Gorillaz, Sparks - The Happy Dictator (feat. Sparks) (SPOTISAVER).mp3")
   },
   {
-    title: "Friday", //184
+    title: "Friday", //150
     artist: "Ice Cube",
     src: "songs/Ice Cube - Friday (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Ice Cube - Friday (SPOTISAVER).mp3")
   },
   {
-    title: "You Know How We Do It", //185
+    title: "You Know How We Do It", //151
     artist: "Ice Cube",
     src: "songs/Ice Cube - You Know How We Do It (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Ice Cube - You Know How We Do It (SPOTISAVER).mp3")
   },
   {
-    title: "Until We Rich", //186
+    title: "Until We Rich", //152
     artist: "Ice Cube, Krayzie Bone",
     src: "songs/Ice Cube, Krayzie Bone - Until We Rich (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Ice Cube, Krayzie Bone - Until We Rich (SPOTISAVER).mp3")
   },
   {
-    title: "Fantastic Voyage", //187
+    title: "Fantastic Voyage", //153
     artist: "Lakeside",
     src: "songs/Lakeside - Fantastic Voyage (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Lakeside - Fantastic Voyage (SPOTISAVER).mp3")
   },
   {
-    title: "So Fresh, So Clean", //188
+    title: "So Fresh, So Clean", //154
     artist: "Outkast",
     src: "songs/Outkast - So Fresh, So Clean (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Outkast - So Fresh, So Clean (SPOTISAVER).mp3")
   },
   {
-    title: "2001", //189
+    title: "2001", //155
     artist: "Snoop Dogg",
     src: "songs/Snoop Dogg - 2001 (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg - 2001 (SPOTISAVER).mp3")
   },
   {
-    title: "Stoplight", //190
+    title: "Stoplight", //156
     artist: "Snoop Dogg",
     src: "songs/Snoop Dogg - Stoplight (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg - Stoplight (SPOTISAVER).mp3")
   },
   {
-    title: "Suited N Booted", //191
+    title: "Suited N Booted", //157
     artist: "Snoop Dogg",
     src: "songs/Snoop Dogg - Suited N Booted (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg - Suited N Booted (SPOTISAVER).mp3")
   },
   {
-    title: "Boss' Life", //192
+    title: "Boss' Life", //158
     artist: "Snoop Dogg, Akon",
     src: "songs/Snoop Dogg, Akon - Boss' Life (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Akon - Boss' Life (SPOTISAVER).mp3")
   },
   {
-    title: "Ups & Downs - Album Version (Explicit) w o interlude", //193
+    title: "Ups & Downs - Album Version (Explicit) w o interlude", //159
     artist: "Snoop Dogg, Bee Gees",
     src: "songs/Snoop Dogg, Bee Gees - Ups & Downs - Album Version (Explicit) w o interlude (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Bee Gees - Ups & Downs - Album Version (Explicit) w o interlude (SPOTISAVER).mp3")
   },
   {
-    title: "Gorgeous (feat. Jhené Aiko)", //194
+    title: "Gorgeous (feat. Jhené Aiko)", //160
     artist: "Snoop Dogg, Dr. Dre, Jhené Aiko",
     src: "songs/Snoop Dogg, Dr. Dre, Jhené Aiko - Gorgeous (feat. Jhené Aiko) (SPOTISAVER).mp3",
     cover: getMp3Art("songs/Snoop Dogg, Dr. Dre, Jhené Aiko - Gorgeous (feat. Jhené Aiko) (SPOTISAVER).mp3")
   },
   {
-    title: "After Last Night", //195
+    title: "After Last Night", //161
     artist: "Bruno Mars, Anderson .Paak, Silk Sonic, Thundercat, Bootsy Collins",
     src: "songs/SpotiDownloader.com - After Last Night (with Thundercat & Bootsy Collins) - Bruno Mars.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - After Last Night (with Thundercat & Bootsy Collins) - Bruno Mars.mp3")
   },
   {
-    title: "Silk Sonic X After The Storm", //196
+    title: "Silk Sonic X After The Storm", //162
     artist: "Silk Sonic, Tyler, The Creator, Bootsy Collins",
     src: "songs/Silk Sonic X After The Storm.mp3",
     cover: getMp3Art("songs/Silk Sonic X After The Storm.mp3")
   },
   {
-    title: "Young, Wild & Free (feat. Bruno Mars)", //197
+    title: "Young, Wild & Free (feat. Bruno Mars)", //163
     artist: "Snoop Dogg, Wiz Khalifa, Bruno Mars",
     src: "songs/SpotiDownloader.com - Young, Wild & Free (feat. Bruno Mars) - Snoop Dogg.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Young, Wild & Free (feat. Bruno Mars) - Snoop Dogg.mp3")
   }, 
   {
-    title: "19-2000 (Souldchild Remix)", //198
+    title: "19-2000 (Souldchild Remix)", //164
     artist: "Gorillaz",
     src: "songs/SpotiDownloader.com - 19-2000 - Soulchild Remix - Gorillaz.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - 19-2000 - Soulchild Remix - Gorillaz.mp3"),
     video: "videos/Gorillaz4.mp4",
   }, 
   {
-    title: "New Gold (feat. Tame Impala and Bootie Brown)", //199
+    title: "New Gold (feat. Tame Impala and Bootie Brown)", //165
     artist: "Gorillaz, Tame Impala, Bootie Brown",
     src: "songs/SpotiDownloader.com - New Gold (feat. Tame Impala and Bootie Brown) - Gorillaz.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - New Gold (feat. Tame Impala and Bootie Brown) - Gorillaz.mp3"),
     video: "videos/Gorillaz2.mp4",
   }, 
   {
-    title: "Silent Running (feat. Adeleye Omotayo)", //200
+    title: "Silent Running (feat. Adeleye Omotayo)", //166
     artist: "Gorillaz, Adeleye Omotayo",
     src: "songs/SpotiDownloader.com - Silent Running (feat. Adeleye Omotayo) - Gorillaz.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Silent Running (feat. Adeleye Omotayo) - Gorillaz.mp3"),
     video: "videos/Gorillaz2.mp4",
   },
   {
-    title: "Humility (feat. George Benson)", //201
+    title: "Humility (feat. George Benson)", //167
     artist: "Gorillaz, George Benson",
     src: "songs/SpotiDownloader.com - Humility (feat. George Benson) - Gorillaz.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Humility (feat. George Benson) - Gorillaz.mp3"),
@@ -1453,7 +1239,7 @@ const playlist = [
     lrc: "LRC files/Humility (feat. George Benson) - Gorillaz, George Benson.lrc",
   },
   {
-    title: "Re-Hash", //202
+    title: "Re-Hash", //168
     artist: "Gorillaz, Miho Hatori",
     src: "songs/SpotiDownloader.com - Re-Hash - Gorillaz.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Re-Hash - Gorillaz.mp3"),
@@ -1461,7 +1247,7 @@ const playlist = [
     lrc: "LRC files/Re-Hash - Gorillaz, Miho Hatori.lrc",
   },
   {
-    title: "Tarantula", //203
+    title: "Tarantula", //169
     artist: "Gorillaz",
     src: "songs/SpotiDownloader.com - Tarantula - Gorillaz.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Tarantula - Gorillaz.mp3"),
@@ -1469,12 +1255,24 @@ const playlist = [
     lrc: "LRC files/Tarantula - Gorillaz.lrc",
   },
   {
-    title: "Rhinestone Eyes", //204
+    title: "Rhinestone Eyes", //170
     artist: "Gorillaz",
     src: "songs/SpotiDownloader.com - Rhinestone Eyes - Gorillaz.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Rhinestone Eyes - Gorillaz.mp3"),
     video: "videos/Gorillaz7.mp4",
     lrc: "LRC files/Rhinestone Eyes - Gorillaz.lrc",
+  },
+  {
+    title: "Harto", //171
+    artist: "Redimi2",
+    src: "songs/SpotiDownloader.com - Harto - Redimi2.mp3",
+    cover: getMp3Art("songs/SpotiDownloader.com - Harto - Redimi2.mp3"),  
+  },
+  {
+    title: "Blindao", //172
+    artist: "Redimi2",
+    src: "songs/Blindao_spotdown.org.mp3",
+    cover: getMp3Art("songs/Blindao_spotdown.org.mp3"),  
   },/* 
   {
     title: "", //3##
@@ -1487,13 +1285,13 @@ const playlist = [
 ];
 
 const playlistOrder = {
-  LikedSongs: [74, 75,  73,  77, 76,           56,   70, 68, 67, 72, 46, /*777, */11, 66, 71, 34, 3,   /*a ciegas, estoy TRANQUILO, */59,  58, 57, 55,  50,  52, 54, /*en DIOS tengo mas, DIOS nunca abandona, */53, /*promesas*/  12, 49, 48, 47, 44, 5, 29,  /*rompiendo, */ 32,  /*bye bye, */ 28,    4, 41,   39,      35, 36, 22, 31, 37,   24, 6,  20, 2,  26, 1, 12, 11,  /*la fiesta, */15,  14,         /*eterno amor deluz, */ /*escogido fui de dios 2002, */             /*que mi fe no falle evan craft*/     /*solo kim richards*/      /*<---pentagrama remix*/              42, /*montana*/7, 43,   ],
-  LockIn: [100, 88, 86, 85, 84, 76, 77, 53, 54, 52, 73,  74, 75,   66,   70, 71, 72, 67, 68, 60, 59, 57, 56,  55, 50, 49, 44, 5, 3, 11, 12, 23, 14, 46, 47, 42, 45, 36,  37,  35, 28, 27,  34,      38,  39,  40,  29, 41, 48, 30, 31, 32, 33, 1,  26, 4, 22,   13,  24, 7, 2, 25, 6,  15, 16, 17,            9, 20, 0, 21,   19,           18,              ],
-  MUSIKO: [     103,  101,                              59,                                                         ],
-  LocosComoYo :[53, 54, 60, 71, 3, 36, 72, 70, 68, 67, 13, 46, 11, 12, 52,  57, 73, 82, 83,  74, 75, 47, 86, 100, 20, 35, 76, 77, 88, 105, 89, 87, 78, 79, 80, 81, 90, 91, 92, 93, 94, 102, 95, 96, 97, 98, 99],
-  Gorillaz: [109, 97, 116, 107, 204, 117, 199, 118, 201, 141, 106, 119, 127, 144, 182, 198, 98, 148, 200, 123, 145, 147, 95, 146, 140, 142, 143, 183, 126, 202, 124, 96, 99, 138, 139, 203],
-  SnoopDogg: [197, 115, 93, 92, 91, 108, 159, 158, 153, 152, 155, 162, 161, 160, 156, 163, 154, 94, 90, 120, 121, 122, 125, 189, 190, 191, 192, 193, 194, 95, 96, 102, 87, 143, 146, 177, 79, 81, 110, 112, 113, 129, 132, 135, 157, 165],
-  absolutePlaylist : [90, 91, 106, 107, 108, 109, 92, 89, 81, 125, 110, 79, 80, 111, 93, 97, 98, 99, 96, 112, 113, 114, 115, 116, 117, 118, 119, 127, 126, 120, 121, 122, 123, 124, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204],
+  LikedSongs: [43, 44,  42,  46, 45,              39, 38, 37, 41, 27, /*777, */7,  40, 19, 3,   /*a ciegas, estoy TRANQUILO, */35,   34, 33,  29,  30, 32, /*en DIOS tengo mas, DIOS nunca abandona, */31, /*promesas*/  8,   28, 25, 5,   /*rompiendo, */   /*bye bye, */ 17,    4, 23,         20, 21, 14, 18, 22,      13, 2,  16, 1, 8, 7,  /*la fiesta, */  10,         /*eterno amor deluz, */ /*escogido fui de dios 2002, */             /*que mi fe no falle evan craft*/     /*solo kim richards*/      /*<---pentagrama remix*/               /*montana*/6, 24,   ],
+  LockIn: [69, 57, 55, 54, 53, 45, 46, 31, 32, 30, 42,  43, 44,      39, 40, 41, 37, 38, 36, 35, 34,   33, 29,  25, 5, 3, 7, 8,  10, 27, 28,  26, 21,  22,  20, 17,   19,             23,   18,   1,  16, 4, 14,   9,   6, 2, 15,     11,             13, 0,               12,              ],
+  MUSIKO: [                                     35,                                                         ],
+  LocosComoYo :[31, 32, 36, 40, 3, 172, 171, 21, 41, 39, 38, 37, 9, 27, 7, 8, 30,  34, 42, 51, 52,  43, 44, 28, 55, 69, 13, 20, 45, 46, 57, 71, 58, 56, 47, 48, 49, 50, 59, 60, 61, 62, 63, 70, 64, 65, 66, 67, 68],
+  Gorillaz: [75, 66, 82, 73, 170, 83, 165, 84, 167, 107, 72, 85, 93, 110, 148, 164, 67, 114, 166, 89, 111, 113, 64, 112, 106, 108, 109, 149, 92, 168, 90, 65, 68, 104, 105, 169],
+  SnoopDogg: [163, 81, 62, 61, 60, 74, 125, 124, 119, 118, 121, 128, 127, 126, 122, 129, 120, 63, 59, 86, 87, 88, 91, 155, 156, 157, 158, 159, 160, 64, 65, 70, 56, 109, 112, 143, 48, 50, 76, 78, 79, 95, 98, 101, 123, 131],
+  absolutePlaylist : [59, 60, 72, 73, 74, 75, 61, 58, 50, 91, 76, 48, 49, 77, 62, 66, 67, 68, 65, 78, 79, 80, 81, 82, 83, 84, 85, 93, 92, 86, 87, 88, 89, 90, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170],
 };
 
 const artistPages = {
