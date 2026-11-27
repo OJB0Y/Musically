@@ -1281,6 +1281,96 @@ const playlist = [
     cover: getMp3Art("songs/SpotiDownloader.com - 9mm - Memphis Cult.mp3"),
     video: "videos/CanvasDownloader_Memphis_Cult_1795494981363.mp4",
     lrc: "LRC files/9mm - Memphis Cult, Groove Dealers, SPLYXER.lrc",  
+  },
+  {
+    title: "St. Chroma", //174
+    artist: "Tyler, The Creator, Daniel Caesar",
+    src: "songs/1. St. Chroma (feat. Daniel Caesar).mp3",
+    cover: getMp3Art("songs/1. St. Chroma (feat. Daniel Caesar).mp3"),
+  },
+  {
+    title: "Rah Tah Tah", //175
+    artist: "Tyler, The Creator",
+    src: "songs/2. Rah Tah Tah.mp3",
+    cover: getMp3Art("songs/2. Rah Tah Tah.mp3"),
+  },
+  {
+    title: "Noid", //176
+    artist: "Tyler, The Creator",
+    src: "songs/3. Noid.mp3",
+    cover: getMp3Art("songs/3. Noid.mp3"),
+  },
+  {
+    title: "Darling, I", //177
+    artist: "Tyler, The Creator, Teezo Touchdown",
+    src: "songs/4. Darling, I (feat. Teezo Touchdown).mp3",
+    cover: getMp3Art("songs/4. Darling, I (feat. Teezo Touchdown).mp3"),
+  },
+  {
+    title: "Hey Jane", //178
+    artist: "Tyler, The Creator",
+    src: "songs/5. Hey Jane.mp3",
+    cover: getMp3Art("songs/5. Hey Jane.mp3"),
+  },
+  {
+    title: "I Killed You", //179
+    artist: "Tyler, The Creator",
+    src: "songs/6. I Killed You.mp3",
+    cover: getMp3Art("songs/6. I Killed You.mp3"),
+  },
+  {
+    title: "Judge Judy", //180
+    artist: "Tyler, The Creator",
+    src: "songs/7. Judge Judy.mp3",
+    cover: getMp3Art("songs/7. Judge Judy.mp3"),
+  },
+  {
+    title: "Sticky", //181
+    artist: "Tyler, The Creator, GloRilla, Sexyy Red, Lil Wayne",
+    src: "songs/8. Sticky (feat. GloRilla, Sexyy Red & Lil Wayne)_spotdown.org.mp3",
+    cover: getMp3Art("songs/8. Sticky (feat. GloRilla, Sexyy Red & Lil Wayne)_spotdown.org.mp3"),
+  },
+  {
+    title: "Take Your Mask Off", //182
+    artist: "Tyler, The Creator, Daniel Caesar, LaToiya Williams",
+    src: "songs/9. Take Your Mask Off (feat. Daniel Caesar & LaToiya Williams).mp3",
+    cover: getMp3Art("songs/9. Take Your Mask Off (feat. Daniel Caesar & LaToiya Williams).mp3"),
+  },
+  {
+    title: "Tomorrow", //183
+    artist: "Tyler, The Creator",
+    src: "songs/10. Tomorrow.mp3",
+    cover: getMp3Art("songs/10. Tomorrow.mp3"),
+  },
+  {
+    title: "Thought I Was Dead", //184
+    artist: "Tyler, The Creator, ScHoolboy Q, Santigold",
+    src: "songs/11. Thought I Was Dead (feat. ScHoolboy Q & Santigold).mp3",
+    cover: getMp3Art("songs/11. Thought I Was Dead (feat. ScHoolboy Q & Santigold).mp3"),
+  },
+  {
+    title: "Mother", //185
+    artist: "Tyler, The Creator",
+    src: "songs/12. Mother.mp3",
+    cover: getMp3Art("songs/12. Mother.mp3"),
+  },
+  {
+    title: "Like Him", //186
+    artist: "Tyler, The Creator, Lola Young",
+    src: "songs/13. Like Him (feat. Lola Young).mp3",
+    cover: getMp3Art("songs/13. Like Him (feat. Lola Young).mp3"),
+  },
+  {
+    title: "Balloon", //187
+    artist: "Tyler, The Creator, Doechii",
+    src: "songs/14. Balloon (feat. Doechii).mp3",
+    cover: getMp3Art("songs/14. Balloon (feat. Doechii).mp3"),
+  },
+  {
+    title: "I Hope You Find Your Way Home", //188
+    artist: "Tyler, The Creator",
+    src: "songs/15. I Hope You Find Your Way Home.mp3",
+    cover: getMp3Art("songs/15. I Hope You Find Your Way Home.mp3"),
   },/* 
   {
     title: "", //3##
@@ -1293,13 +1383,14 @@ const playlist = [
 ];
 
 const playlistOrder = {
-  LikedSongs: [43, 44,  42,  46, 45,              39, 38, 37, 41, 27, /*777, */7,  40, 19, 3,   /*a ciegas, estoy TRANQUILO, */35,   34, 33,  29,  30, 32, /*en DIOS tengo mas, DIOS nunca abandona, */31, /*promesas*/  8,   28, 25, 5,   /*rompiendo, */   /*bye bye, */ 17,    4, 23,         20, 21, 14, 18, 22,      13, 2,  16, 1, 8, 7,  /*la fiesta, */  10,         /*eterno amor deluz, */ /*escogido fui de dios 2002, */             /*que mi fe no falle evan craft*/     /*solo kim richards*/      /*<---pentagrama remix*/               /*montana*/6, 24,   ],
+  LikedSongs: [43, 44,  42,  46, 45,              39, 38, 37, 41, 27, /*777, */7,  40, 19, 3,   /*a ciegas, estoy TRANQUILO, */35,   34, 33,  29,  30, 32, /*en DIOS tengo mas, DIOS nunca abandona, */31, /*promesas*/  8,   28, 25, 5,   /*rompiendo, */   /*bye bye, */ 17,    4, 23,         20, 21, 14, 18, 22,      13, 2,  16, 1, 8, 7,  /*la fiesta, */  10,         /*eterno amor deluz, */ /*escogido fui de dios 2002, */             /*que mi fe no falle evan craft*/     /*solo kim richards*/      /*<---pentagrama remix*/               /*montana*/6, 24, 177, 178, 180, 176],
+  "CHROMAKOPIA+": [174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188],
   LockIn: [69, 57, 55, 54, 53, 45, 46, 31, 32, 30, 42,  43, 44,      39, 40, 41, 37, 38, 36, 35, 34,   33, 29,  25, 5, 3, 7, 8,  10, 27, 28,  26, 21,  22,  20, 17,   19,             23,   18,   1,  16, 4, 14,   9,   6, 2, 15,     11,             13, 0,               12,              ],
   MUSIKO: [                                     35,                                                         ],
   LocosComoYo :[31, 32, 36, 40, 3, 172, 171, 21, 41, 39, 38, 37, 9, 27, 7, 8, 30,  34, 42, 51, 52,  43, 44, 28, 55, 69, 13, 20, 45, 46, 57, 71, 58, 56, 47, 48, 49, 50, 59, 60, 61, 62, 63, 70, 64, 65, 66, 67, 68],
   Gorillaz: [75, 66, 82, 73, 170, 83, 165, 84, 167, 107, 72, 85, 93, 110, 148, 164, 67, 114, 166, 89, 111, 113, 64, 112, 106, 108, 109, 149, 92, 168, 90, 65, 68, 104, 105, 169],
   SnoopDogg: [163, 81, 62, 61, 60, 74, 125, 124, 119, 118, 121, 128, 127, 126, 122, 129, 120, 63, 59, 86, 87, 88, 91, 155, 156, 157, 158, 159, 160, 64, 65, 70, 56, 109, 112, 143, 48, 50, 76, 78, 79, 95, 98, 101, 123, 131],
-  absolutePlaylist : [59, 60, 72, 73, 74, 75, 61, 58, 50, 91, 76, 48, 49, 77, 62, 66, 67, 68, 65, 78, 79, 80, 81, 82, 83, 84, 85, 93, 92, 86, 87, 88, 89, 90, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 173],
+  absolutePlaylist : [59, 60, 72, 73, 74, 75, 61, 58, 50, 91, 76, 48, 49, 77, 62, 66, 67, 68, 65, 78, 79, 80, 81, 82, 83, 84, 85, 93, 92, 86, 87, 88, 89, 90, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 173, 177, 178, 180, 176],
 };
 
 const artistPages = {
@@ -1317,6 +1408,7 @@ const artistPages = {
 
 const playlistHex = {
   LikedSongs: getSongColors("images/Liked.png").then(colors => colors.dark),
+  "CHROMAKOPIA+": getSongColors("images/Cover of CHROMAKOPIA + by Tyler, The Creator.jpg").then(colors => colors.dark),
   LockIn: getSongColors("images/lockIN.png").then(colors => colors.dark),
   MUSIKO: getSongColors("images/MUSIKO.png").then(colors => colors.dark),
   LocosComoYo: getSongColors("images/LocosComoYo.png").then(colors => colors.dark),
@@ -1327,6 +1419,7 @@ const playlistHex = {
 
 const playlistEndHex = {
   LikedSongs: getPlaylistEndHex("images/Liked.png"),
+  "CHROMAKOPIA+": getPlaylistEndHex("images/Cover of CHROMAKOPIA + by Tyler, The Creator.jpg"),
   LockIn: getPlaylistEndHex("images/lockIN.png"),
   MUSIKO: getPlaylistEndHex("images/MUSIKO.png"),
   LocosComoYo: getPlaylistEndHex("images/LocosComoYo.png"),
@@ -1379,7 +1472,7 @@ async function getSongColors(imageUrl) {
 
          // Brown: dark, warm hue, with red generally exceeding blue
          const isBrown =
-               brightness < 110 &&
+               brightness < 105 &&
                r > g &&
                g >= b &&
                (r - b) > 25 &&
@@ -1459,7 +1552,7 @@ async function getSongColors(imageUrl) {
          const b = parseInt(hexColor.slice(5, 7), 16);
 
          if (window.innerWidth > 1400) {
-            return (r * 0.299 + g * 0.587 + b * 0.114) < 30;
+            return (r * 0.299 + g * 0.587 + b * 0.114) < 50;
          }
 
          return (r * 0.299 + g * 0.587 + b * 0.114) < 50;
@@ -1510,21 +1603,34 @@ async function getSongColors(imageUrl) {
 
       const originalDarkColor = palette.DarkVibrant?.getHex() || "#121212";
 
-      const useVibrantInstead = isBlackOrBrown(originalDarkColor);
+      const muted = palette.Muted?.getHex() || "#121212";
 
-      let darkColor = useVibrantInstead
-         ? trueVibrantColor
-         : originalDarkColor;
+      const darkMuted = palette.DarkMuted?.getHex() || "#121212";
+
+      let darkColor = originalDarkColor;
+
+      let useVibrantInstead = false;
+
+      // First fallback: Muted
+      if (isTooDark(darkColor) || isBlackOrBrown(darkColor)) {
+        darkColor = darkMuted;
+
+        // Second fallback: Vibrant
+        if (isTooDark(darkColor) || isBlackOrBrown(darkColor)) {
+            darkColor = muted;
+
+            if (isTooDark(darkColor) || isBlackOrBrown(darkColor)) {
+            darkColor = trueVibrantColor;
+            useVibrantInstead = true;
+          }
+        }
+      }
 
       let vibrantColor = trueVibrantColor;
 
       const lightColor = palette.LightVibrant?.getHex() || "#121212";
 
-      const muted = palette.Muted?.getHex() || "#121212";
-
       const lightMuted = palette.LightMuted?.getHex() || "#121212";
-
-      const darkMuted = palette.DarkMuted?.getHex() || "#121212";
 
 
    // Adjust Vibrant color
