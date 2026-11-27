@@ -1927,6 +1927,13 @@ opacity: 0.33;
   font-weight: 700;
 }
 
+.library-wrapper {
+  background:linear-gradient(to bottom,#13131353, #00000089 10%);
+}
+
+.banner-wrapper{
+  background: linear-gradient(to bottom, #ffffff41, #00000000 80%);
+}
 
 /* ================= MOBILE ================= */
 
@@ -1964,12 +1971,12 @@ opacity: 0.33;
   }
 
   .library-playlist-header .library-playlist-cover {
-    width: 145px;
-    height: 145px;
+    width: 160px;
+    height: 160px;
   }
 
   #libraryTitle {
-    font-size: 23px;
+    font-size: 35px;
   }
 
   .library-page-actions {

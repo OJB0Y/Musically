@@ -1552,7 +1552,7 @@ async function getSongColors(imageUrl) {
          const b = parseInt(hexColor.slice(5, 7), 16);
 
          if (window.innerWidth > 1400) {
-            return (r * 0.299 + g * 0.587 + b * 0.114) < 50;
+            return (r * 0.299 + g * 0.587 + b * 0.114) < 47;
          }
 
          return (r * 0.299 + g * 0.587 + b * 0.114) < 50;
@@ -2546,6 +2546,9 @@ function updateCoverSize() {
     realBottomBar.style.width = '99.3%';
     player.style.transform = 'translateX(28%)';
     player.style.width = '70%';
+    libraryPlaylistCover.style.width = '16%';
+    libraryPlaylistCover.style.height = '16%';
+    libraryTitle.style.fontSize = '5rem';
   } else {
     nowPlayingImg.style.maxWidth = '400px';
     nowPlayingImg.style.marginBottom = '1.5rem';
@@ -2554,6 +2557,9 @@ function updateCoverSize() {
     coverWrapper.style.marginBottom = '4vh';
     player.style.transform = 'translateX(0%)';
     player.style.width = '100%';
+    libraryPlaylistCover.style.width = '150px';
+    libraryPlaylistCover.style.height = '150px';
+    libraryTitle.style.fontSize = '30px';
   }
 
   // Artist profile picture
