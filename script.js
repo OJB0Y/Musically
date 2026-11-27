@@ -1371,6 +1371,66 @@ const playlist = [
     artist: "Tyler, The Creator",
     src: "songs/15. I Hope You Find Your Way Home.mp3",
     cover: getMp3Art("songs/15. I Hope You Find Your Way Home.mp3"),
+  },
+  {
+    title: "Taking What's Not Yours", //189
+    artist: "TV Girl",
+    src: "songs/Taking What's Not Yours_spotdown.org.mp3",
+    cover: getMp3Art("songs/Taking What's Not Yours_spotdown.org.mp3"),
+  },
+  {
+    title: "Song About Me", //190
+    artist: "TV Girl",
+    src: "songs/Song About Me_spotdown.org.mp3",
+    cover: getMp3Art("songs/Song About Me_spotdown.org.mp3"),
+  },
+  {
+    title: "Cigarettes out the Window", //191
+    artist: "TV Girl",
+    src: "songs/Cigarettes out the Window_spotdown.org.mp3",
+    cover: getMp3Art("songs/Cigarettes out the Window_spotdown.org.mp3"),
+  },
+  {
+    title: "Till You Tell Me to Leave", //192
+    artist: "TV Girl",
+    src: "songs/Till You Tell Me to Leave_spotdown.org.mp3",
+    cover: getMp3Art("songs/Till You Tell Me to Leave_spotdown.org.mp3"),
+  },
+  {
+    title: "Not Allowed", //193
+    artist: "TV Girl",
+    src: "songs/Not Allowed_spotdown.org.mp3",
+    cover: getMp3Art("songs/Not Allowed_spotdown.org.mp3"),
+  },
+  {
+    title: "(Do The) Act Like You Never Met Me", //194
+    artist: "TV Girl",
+    src: "songs/(Do The) Act Like You Never Met Me_spotdown.org.mp3",
+    cover: getMp3Art("songs/(Do The) Act Like You Never Met Me_spotdown.org.mp3"),
+  },
+  {
+    title: "Safeword", //195
+    artist: "TV Girl",
+    src: "songs/Safeword_spotdown.org.mp3",
+    cover: getMp3Art("songs/Safeword_spotdown.org.mp3"),
+  },
+  {
+    title: "For You", //196
+    artist: "TV Girl",
+    src: "songs/For You_spotdown.org.mp3",
+    cover: getMp3Art("songs/For You_spotdown.org.mp3"),
+  },
+  {
+    title: "Loving Machine", //197
+    artist: "TV Girl",
+    src: "songs/Loving Machine_spotdown.org.mp3",
+    cover: getMp3Art("songs/Loving Machine_spotdown.org.mp3"),
+  },
+  {
+    title: "Heaven Is a Bedroom", //198
+    artist: "TV Girl",
+    src: "songs/Heaven Is a Bedroom_spotdown.org.mp3",
+    cover: getMp3Art("songs/Heaven Is a Bedroom_spotdown.org.mp3"),
   },/* 
   {
     title: "", //3##
@@ -1385,12 +1445,13 @@ const playlist = [
 const playlistOrder = {
   LikedSongs: [43, 44,  42,  46, 45,              39, 38, 37, 41, 27, /*777, */7,  40, 19, 3,   /*a ciegas, estoy TRANQUILO, */35,   34, 33,  29,  30, 32, /*en DIOS tengo mas, DIOS nunca abandona, */31, /*promesas*/  8,   28, 25, 5,   /*rompiendo, */   /*bye bye, */ 17,    4, 23,         20, 21, 14, 18, 22,      13, 2,  16, 1, 8, 7,  /*la fiesta, */  10,         /*eterno amor deluz, */ /*escogido fui de dios 2002, */             /*que mi fe no falle evan craft*/     /*solo kim richards*/      /*<---pentagrama remix*/               /*montana*/6, 24, 177, 178, 180, 176],
   "CHROMAKOPIA+": [174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188],
+  WhoReallyCares: [189, 190, 191, 192, 193, 194, 195, 196, 197, 198],
   LockIn: [69, 57, 55, 54, 53, 45, 46, 31, 32, 30, 42,  43, 44,      39, 40, 41, 37, 38, 36, 35, 34,   33, 29,  25, 5, 3, 7, 8,  10, 27, 28,  26, 21,  22,  20, 17,   19,             23,   18,   1,  16, 4, 14,   9,   6, 2, 15,     11,             13, 0,               12,              ],
   MUSIKO: [                                     35,                                                         ],
   LocosComoYo :[31, 32, 36, 40, 3, 172, 171, 21, 41, 39, 38, 37, 9, 27, 7, 8, 30,  34, 42, 51, 52,  43, 44, 28, 55, 69, 13, 20, 45, 46, 57, 71, 58, 56, 47, 48, 49, 50, 59, 60, 61, 62, 63, 70, 64, 65, 66, 67, 68],
   Gorillaz: [75, 66, 82, 73, 170, 83, 165, 84, 167, 107, 72, 85, 93, 110, 148, 164, 67, 114, 166, 89, 111, 113, 64, 112, 106, 108, 109, 149, 92, 168, 90, 65, 68, 104, 105, 169],
   SnoopDogg: [163, 81, 62, 61, 60, 74, 125, 124, 119, 118, 121, 128, 127, 126, 122, 129, 120, 63, 59, 86, 87, 88, 91, 155, 156, 157, 158, 159, 160, 64, 65, 70, 56, 109, 112, 143, 48, 50, 76, 78, 79, 95, 98, 101, 123, 131],
-  absolutePlaylist : [59, 60, 72, 73, 74, 75, 61, 58, 50, 91, 76, 48, 49, 77, 62, 66, 67, 68, 65, 78, 79, 80, 81, 82, 83, 84, 85, 93, 92, 86, 87, 88, 89, 90, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 173, 177, 178, 180, 176],
+  absolutePlaylist : [59, 60, 72, 73, 74, 75, 61, 58, 50, 91, 76, 48, 49, 77, 62, 66, 67, 68, 65, 78, 79, 80, 81, 82, 83, 84, 85, 93, 92, 86, 87, 88, 89, 90, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 173, 177, 178, 180, 176, 191],
 };
 
 const artistPages = {
@@ -1409,6 +1470,7 @@ const artistPages = {
 const playlistHex = {
   LikedSongs: getSongColors("images/Liked.png").then(colors => colors.dark),
   "CHROMAKOPIA+": getSongColors("images/Cover of CHROMAKOPIA + by Tyler, The Creator.jpg").then(colors => colors.dark),
+  WhoReallyCares: getSongColors("images/Cover of Who Really Cares by TV Girl.jpg").then(colors => colors.dark),
   LockIn: getSongColors("images/lockIN.png").then(colors => colors.dark),
   MUSIKO: getSongColors("images/MUSIKO.png").then(colors => colors.dark),
   LocosComoYo: getSongColors("images/LocosComoYo.png").then(colors => colors.dark),
@@ -1420,6 +1482,7 @@ const playlistHex = {
 const playlistEndHex = {
   LikedSongs: getPlaylistEndHex("images/Liked.png"),
   "CHROMAKOPIA+": getPlaylistEndHex("images/Cover of CHROMAKOPIA + by Tyler, The Creator.jpg"),
+  WhoReallyCares: getPlaylistEndHex("images/Cover of Who Really Cares by TV Girl.jpg"),
   LockIn: getPlaylistEndHex("images/lockIN.png"),
   MUSIKO: getPlaylistEndHex("images/MUSIKO.png"),
   LocosComoYo: getPlaylistEndHex("images/LocosComoYo.png"),
