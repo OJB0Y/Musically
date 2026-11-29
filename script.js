@@ -1431,6 +1431,12 @@ const playlist = [
     artist: "TV Girl",
     src: "songs/Heaven Is a Bedroom_spotdown.org.mp3",
     cover: getMp3Art("songs/Heaven Is a Bedroom_spotdown.org.mp3"),
+  },
+  {
+    title: "Musica Cristiana Navideña", //199 (add this later to a different christmas playlist)
+    artist: "Musica Cristiana", //guys, is an hour long mp3 a little TOO long????
+    src: "songs/MÚSICA CRISTIANA NAVIDEÑA🎄TOP 20 DE CANCIONES CRISTIANAS PARA NAVIDAD 2027 CON PAZ Y ARMONÍA (1).mp3",
+    cover: getMp3Art("songs/MÚSICA CRISTIANA NAVIDEÑA🎄TOP 20 DE CANCIONES CRISTIANAS PARA NAVIDAD 2027 CON PAZ Y ARMONÍA (1).mp3"),
   },/* 
   {
     title: "", //3##
